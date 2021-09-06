@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://itedgenews.ng/wp-content/uploads/2021/01/Machine-Learning.jpg" alt="drawing" width="600"/>
+</p>
+
 # Problem Description
 
 The problem of unlabelled data is a big issue in machine learning. With an increase in the availability
