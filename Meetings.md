@@ -3,3 +3,7 @@ Following the agile methodology, Scrum, this project is being maintained with it
 Each of the Sprints can be seen below:
 
 - [Sprint 1](Sprint%20One)
+  - [Week 1](Week%20One)
+  - [Week 2](Week%20Two)
+  - [Week 3](Week%20Three)
+  - [Week 4](Week%20Four)
