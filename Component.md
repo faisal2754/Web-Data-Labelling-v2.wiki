@@ -1,0 +1,1 @@
+![pic](https://github.com/faisal2754/Web-Data-Labelling-v2/blob/main/Docs/diagrams/Development/Component.png)
