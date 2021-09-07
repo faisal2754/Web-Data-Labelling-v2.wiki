@@ -22,7 +22,7 @@ The larger PBI of adding user accounts and functionality to our site was broken 
 
 ## Sprint Planning Meeting
 - Have a full skeleton of the site up and styled with correct colour scheme and animations (buttons and transitions etc)
-- Login and registration should be fully up and running , Meaning users should stay logged in as they visit other pages or leave the website page. Passwords should be encrypted.
+- Login and registration should be fully up and running, meaning users should stay logged in as they visit other pages or leave the website page. Passwords should be encrypted.
 - Error handling should be efficient and look user friendly
 - Should be able to accept job from the view job page and have it show up in accepted job page (should not be able to accept job unless logged in, otherwise redirect)
 - Link backend and frontend with database queries/mutations (Important)
