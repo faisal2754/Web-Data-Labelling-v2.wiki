@@ -165,3 +165,45 @@ Sipho Sikakane (Scrum master/Frontend):
 - Tasks completed yesterday: Work on filtering jobs
 - Tasks for the day: Continue filtering jobs
 - Impediments: Time
+
+## Daily Scrum Meeting 17th September 2021 11:00am (Friday)
+
+Aharon Cohen (Frontend):
+- Tasks completed yesterday: Jewish Holiday
+- Tasks for the day: Job deletion
+- Impediments: Other lectures and labs
+
+Langiwe Mwale (Frontend):
+- Tasks completed Yesterday: create job final stage
+- Task for the Day: continue create job final stage
+- Impediments: None
+
+Ioanni Balassis: (Frontend):
+- Tasks completed yesterday: continue drop down
+- Tasks for the day: continue drop down
+- Impediments: AAA Labs
+
+Jonathan Nunes (Frontend):
+- Tasks completed yesterday: Fix save button error
+- Tasks for the day: Fix save button error
+- Impediments: Other university work
+
+Faisal Saleem (Backend):
+- Tasks completed yesterday: job deletion
+- Tasks for the day: continue job deletion
+- Impediments: None
+
+Ghulame Mujtaba Arbi (Frontend):
+- Tasks completed yesterday: alignment issues
+- Tasks for the day: Fix up alignment issue of tab switching for how-to page
+- Impediments: Time, work on other projects outside of uni work
+
+Tristan Bester (Backend):
+- Tasks completed yesterday: Work on job deletion
+- Tasks for the day: Worked on job deletion
+- Impediments: None
+
+Sipho Sikakane (Scrum master/Frontend):
+- Tasks completed yesterday: filtering jobs
+- Tasks for the day: Continue filtering jobs
+- Impediments: Time
