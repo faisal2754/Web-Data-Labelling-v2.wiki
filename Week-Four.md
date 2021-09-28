@@ -1,171 +1,125 @@
-## Daily Scrum Meeting 20th September 2021 11:00am (Monday)
+## Daily Scrum Meeting 6th September 2021 11:00am (Monday)
 
 Aharon Cohen (Frontend):
-- Tasks completed yesterday: Worked on other subjects
-- Tasks for the day: worked on edit profile name change
-- Impediments: Other lectures and labs
+- Tasks completed yesterday: Dashboard
+- Tasks for the day: Add created jobs to ‘CreatedJobs’ in dashboard
+- Impediments: AAA lab, lectures, OS lab
 
 Langiwe Mwale (Frontend):
-- Tasks completed Yesterday: clean up 
-- Task for the Day: worked on edit profile name change
-- Impediments:None
+- Tasks completed Yesterday: attempted fixing create job
+- Task for the Day: create job page 
+- Impediments: images wont upload 
 
 Ioanni Balassis: (Frontend):
-- Tasks completed yesterday: helped with modal clean up
-- Tasks for the day: removed filter jobs
-- Impediments: AAA Lab
+- Tasks completed yesterday: view jobs accept functionality done
+- Tasks for the day: help with other stuff
+- Impediments: very behind on uni work
 
 Jonathan Nunes (Frontend):
-- Tasks completed yesterday: Connect labelling to do job button
-- Tasks for the day: Fix save button error
+- Tasks completed yesterday: Finished labelling process
+- Tasks for the day: General cleanup
 - Impediments: Other university work
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Worked on job deletion
-- Tasks for the day: Worked on job deletion
+- Tasks completed yesterday: Worked on increasing coverage
+- Tasks for the day: Ensure frontend is functioning correctly 
+- Impediments: None
+
+Ghulame Mujtaba Arbi (Frontend):
+- Tasks completed yesterday: Completed how-to page theme design
+- Tasks for the day: Help out with uploading files
+- Impediments: Time, work on other projects outside of uni work
+
+Tristan Bester (Backend):
+- Tasks completed yesterday: Complete labelling process
+- Tasks for the day: Ensure frontend is functioning correctly
+- Impediments: None
+
+Sipho Sikakane (Scrum master/Frontend):
+- Tasks completed yesterday: Complete Authentication across the site
+- Tasks for the day: Make sure users can’t access unauthorized areas
+- Impediments: Time
+
+## Daily Scrum Meeting 9th September 2021 11:00am (Thursday)
+
+Aharon Cohen (Frontend):
+- Tasks completed yesterday: Jewish Holiday
+- Tasks for the day: Add created jobs to labelling page
+- Impediments: Other lectures and labs
+
+Langiwe Mwale (Frontend):
+- Tasks completed Yesterday: sign out functionality
+- Task for the Day: restyling modal 
+- Impediments: images won't upload 
+
+Ioanni Balassis: (Frontend):
+- Tasks completed yesterday: fixed dashboard pages
+- Tasks for the day: general cleanup
+- Impediments: AAA Lab
+
+Jonathan Nunes (Frontend):
+- Tasks completed yesterday: General cleanup
+- Tasks for the day: Connect labelling to do job button
+- Impediments: Other university work
+
+Faisal Saleem (Backend):
+- Tasks completed yesterday: Worked on increasing coverage
+- Tasks for the day: Ensure frontend is functioning correctly 
 - Impediments: None
 
 Ghulame Mujtaba Arbi (Frontend):
 - Tasks completed yesterday: Completed post job side of how-to page
-- Tasks for the day: worked on edit profile name change
+- Tasks for the day: Work on tabs to switch between how-to pages
 - Impediments: Time, work on other projects outside of uni work
 
 Tristan Bester (Backend):
-- Tasks completed yesterday: Work on job deletion
-- Tasks for the day: Worked on job deletion
+- Tasks completed yesterday: Complete labelling process
+- Tasks for the day: Ensure frontend is functioning correctly
 - Impediments: None
 
 Sipho Sikakane (Scrum master/Frontend):
-- Tasks completed yesterday: Work on testing
-- Tasks for the day: Look at correct testing
+- Tasks completed yesterday: Tackle deployment of the site
+- Tasks for the day: Still working on deployment
 - Impediments: Time
 
-## Daily Scrum Meeting 21st September 2021 11:00am (Tuesday)
+## Daily Scrum Meeting 10th September 2021 11:00am (Friday)
 
 Aharon Cohen (Frontend):
-- Tasks completed yesterday: edit profile name change 
-- Tasks for the day: edit profile password change
+- Tasks completed yesterday: Added created jobs to labelling page and worked on styling modal
+- Tasks for the day: beautify createJob form
 - Impediments: Other lectures and labs
 
 Langiwe Mwale (Frontend):
-- Tasks completed yesterday: edit profile name change 
-- Tasks for the day: edit profile password change
-- Impediments: None
+- Tasks completed Yesterday: loading icons and error and modal clean up 
+- Task for the Day: change font of site
+- Impediments: 
 
 Ioanni Balassis: (Frontend):
-- Tasks completed yesterday: edit profile name change 
-- Tasks for the day: edit profile password change
+- Tasks completed yesterday: helped with modal clean up
+- Tasks for the day: filter jobs
 - Impediments: AAA Lab
 
 Jonathan Nunes (Frontend):
-- Tasks completed yesterday: edit profile name change 
-- Tasks for the day: edit profile password change
+- Tasks completed yesterday: Connect labelling to do job button
+- Tasks for the day: Restyle components
 - Impediments: Other university work
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Worked on job deletion
-- Tasks for the day: Worked on job deletion routes
+- Tasks completed yesterday: Worked on increasing coverage
+- Tasks for the day: Ensure frontend is functioning correctly 
 - Impediments: None
 
 Ghulame Mujtaba Arbi (Frontend):
-- Tasks completed yesterday: edit profile name change 
-- Tasks for the day: edit profile password change
+- Tasks completed yesterday: Completed post job side of how-to page
+- Tasks for the day: Work on tabs to switch between how-to pages
 - Impediments: Time, work on other projects outside of uni work
 
 Tristan Bester (Backend):
-- Tasks completed yesterday: Work on job deletion
-- Tasks for the day: Worked on job deletion routes
+- Tasks completed yesterday: Complete labelling process
+- Tasks for the day: Ensure frontend is functioning correctly
 - Impediments: None
 
 Sipho Sikakane (Scrum master/Frontend):
-- Tasks completed yesterday: Work on testing
-- Tasks for the day: job delettion frontend
+- Tasks completed yesterday: Finished deployment
+- Tasks for the day: Work on other things
 - Impediments: Time
-
-## Daily Scrum Meeting 22nd September 2021 11:00am (Wednesday)
-
-Aharon Cohen (Frontend):
-- Tasks completed yesterday: edit profile password change
-- Tasks for the day: worked on navbar dropdown
-- Impediments: Other lectures and labs
-
-Langiwe Mwale (Frontend):
-- Tasks completed yesterday: edit profile password change
-- Tasks for the day: worked on navbar dropdown
-- Impediments: None
-
-Ioanni Balassis: (Frontend):
-- Tasks completed yesterday: edit profile password change
-- Tasks for the day: worked on navbar dropdown
-- Impediments: AAA Lab
-
-Jonathan Nunes (Frontend):
-- Tasks completed yesterday: edit profile password change
-- Tasks for the day: worked on navbar dropdown
-- Impediments: Other university work
-
-Faisal Saleem (Backend):
-- Tasks completed yesterday: Worked on job deletion routes
-- Tasks for the day: Worked on job deletion routes
-- Impediments: None
-
-Ghulame Mujtaba Arbi (Frontend):
-- Tasks completed yesterday: edit profile password change
-- Tasks for the day: worked on navbar dropdown
-- Impediments: Time, work on other projects outside of uni work
-
-Tristan Bester (Backend):
-- Tasks completed yesterday: Work on job deletion
-- Tasks for the day: Worked on job deletion routes
-- Impediments: None
-
-Sipho Sikakane (Scrum master/Frontend):
-- Tasks completed yesterday: worked on job delete frontend 
-- Tasks for the day: work on job delete functionality
-- Impediments: Time
- 
-## Daily Scrum Meeting 23rd September 2021 11:00am (Thursday)
-
-Aharon Cohen (Frontend):
-- Tasks completed yesterday: 
-- Tasks for the day:
-- Impediments: Other lectures and labs
-
-Langiwe Mwale (Frontend):
-- Tasks completed Yesterday: worked on navbar dropdown
-- Task for the Day: work on job delete frontend
-- Impediments: None
-
-Ioanni Balassis: (Frontend):
-- Tasks completed yesterday: finished drop down
-- Tasks for the day: fix login error
-- Impediments: AAA Labs
-
-Jonathan Nunes (Frontend):
-- Tasks completed yesterday: drop down 
-- Tasks for the day: login error fix
-- Impediments: Other university work
-
-Faisal Saleem (Backend):
-- Tasks completed yesterday: job deletion
-- Tasks for the day: job deletion testing
-- Impediments: None
-
-Ghulame Mujtaba Arbi (Frontend):
-- Tasks completed yesterday: navbar dropdown
-- Tasks for the day: login error fix
-- Impediments: Time, work on other projects outside of uni work
-
-Tristan Bester (Backend):
-- Tasks completed yesterday: Work on job deletion
-- Tasks for the day: Worked on job deletion test
-- Impediments: None
-
-Sipho Sikakane (Scrum master/Frontend):
-- Tasks completed yesterday: Work on job deletion front end
-- Tasks for the day: job deletion frontend pop up
-- Impediments: Time
-
-## Daily Scrum Meeting 24th September 2021 11:00am (Friday)
-- heritage day public holiday. 
-- no meeting
