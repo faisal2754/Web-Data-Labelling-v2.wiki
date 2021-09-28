@@ -15,3 +15,6 @@
 
 # Label Job
 ![pic](https://github.com/faisal2754/Web-Data-Labelling-v2/blob/main/Docs/diagrams/Process/Activity/Label-Job.png)
+
+# Delete Job
+![pic](https://github.com/faisal2754/Web-Data-Labelling-v2/blob/main/Docs/diagrams/Process/Activity/Delete-Job.png)
