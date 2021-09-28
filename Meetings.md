@@ -6,9 +6,13 @@ Each of the Sprints can be seen below:
   - [Week 1](Week%20One)
   - [Week 2](Week%20Two)
   - [Week 3](Week%20Three)
-  - [Week 4](Week%20Four)
-
+  
 - [Sprint 2](Sprint%20One)
+  - [Week 4](Week%20Four)
   - [Week 5](Week%20Five)
   - [Week 6](Week%20Six)
+  
+
+- [Sprint 3](Sprint%20Three)
   - [Week 7](Week%20Seven)
+
