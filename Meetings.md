@@ -17,6 +17,10 @@ Each of the Sprints can be seen below:
   - [Week 7](Week%20Seven)
   - [Week 8](Week%20Eight)
 
+- [Sprint 4](Sprint%20Four)
+  - [Week 9](Week%20Nine)
+ 
+
 
 
 
