@@ -19,6 +19,9 @@ Each of the Sprints can be seen below:
 
 - [Sprint 4](Sprint%20Four)
   - [Week 9](Week%20Nine)
+  - [Week 10](Week%20Ten)
+  - [Week 11](Week%20Eleven)
+  - [Week 12](Week%20Twelve)
  
 
 
