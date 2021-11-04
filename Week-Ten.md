@@ -22,7 +22,7 @@ Jonathan Nunes (Frontend):
 
 Faisal Saleem (Backend):
 - Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks for the day: Increase coverage
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -63,8 +63,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC quiz
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Testing
+- Tasks for the day: Increased coverage
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -105,8 +105,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC quiz
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Increased coverage
+- Tasks for the day: Work on testing
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -147,8 +147,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC quiz
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Increase coverage
+- Tasks for the day: Increase coverage
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
