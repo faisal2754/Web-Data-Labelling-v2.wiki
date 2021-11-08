@@ -21,8 +21,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC quiz
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Worked on CSV system
+- Tasks for the day: Work on CSV system
 - Impediments: Windows
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -63,9 +63,9 @@ Jonathan Nunes (Frontend):
 - Impediments: PC quiz
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
-- Impediments: Windows
+- Tasks completed yesterday: Worked on CSV system
+- Tasks for the day: Work on CSV system
+- Impediments: None
 
 Ghulame Mujtaba Arbi (Frontend):
 - Tasks completed yesterday: Completed post job side of how-to page
