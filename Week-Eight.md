@@ -21,8 +21,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC Test
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Work on credit system
+- Tasks for the day: Work on credit system
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -63,8 +63,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC Test
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Worked on credit system
+- Tasks for the day: Work on credit system
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -105,8 +105,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC Test
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Worked on credit system
+- Tasks for the day: Work on credit system
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -147,8 +147,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC Test
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Worked on credit system
+- Tasks for the day: Work on credit system
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -189,8 +189,8 @@ Jonathan Nunes (Frontend):
 - Impediments: PC Test
 
 Faisal Saleem (Backend):
-- Tasks completed yesterday: Fixed create job implementation
-- Tasks for the day: Work on job completion tab
+- Tasks completed yesterday: Worked on credit system
+- Tasks for the day: Finish credit system
 - Impediments: Front End
 
 Ghulame Mujtaba Arbi (Frontend):
@@ -200,7 +200,7 @@ Ghulame Mujtaba Arbi (Frontend):
 
 Tristan Bester (Backend):
 - Tasks completed yesterday: Worked on credit system
-- Tasks for the day: Finsi
+- Tasks for the day: Finish credit system
 - Impediments: None
 
 Sipho Sikakane (Scrum master/Frontend):
